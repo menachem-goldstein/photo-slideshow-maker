@@ -1,0 +1,18 @@
+{
+  "closing-text": "תודה שצפיתם",
+  "crf": 20,
+  "duration": 3.5,
+  "effect": "varied",
+  "fit": "cover",
+  "fps": 30,
+  "music-volume": 0.9,
+  "opening-text": "מזל טוב!",
+  "output": "event-slideshow.mp4",
+  "preset": "medium",
+  "resolution": "1080p",
+  "title-duration": 3,
+  "transition": "varied",
+  "transition-duration": 0.8,
+  "video-duration": 5,
+  "zoom-amount": 0.15
+}
