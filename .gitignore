@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Rendered videos and local media
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+slideshow-output/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
